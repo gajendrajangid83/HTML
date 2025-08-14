@@ -1,3 +1,3 @@
-## Deploy To Render                  
+## Deploy To HEROKU                  
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://render.com/deploy?repo=https://github.com/Nitinyadav798900/HTML-Developer/)
+[![Deploy to HEROKU](https://heroku.com/images/deploy-to-heroku-button.svg)](https://heroku.com/deploy?repo=https://heroku.com/deploy?repo=https://github.com/gajendrajangid83/HTML)
